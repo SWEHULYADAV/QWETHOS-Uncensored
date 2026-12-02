@@ -1,8 +1,8 @@
-# QWETHOS
+# QWETHOS-Uncensored
 
-Run your own coding AI model on a free Kaggle or Colab GPU and use it like an API.
+Run your own uncensored coding AI model on a free Kaggle or Colab GPU and use it like an API.
 
-QWETHOS is one Jupyter notebook. You click **Run All**, it sets everything up, and you get an OpenAI-style API (`/v1/chat/completions`) that works with tools like OpenCode, Cursor, Cline, Continue and Open WebUI.
+QWETHOS is one Jupyter notebook. By default it loads a community uncensored version of Qwen 27B (Q4_K_M), and it keeps a smaller 9B model (Qwythos) on disk as a backup. You click **Run All**, it sets everything up, and you get an OpenAI-style API (`/v1/chat/completions`) that works with tools like OpenCode, Cursor, Cline, Continue and Open WebUI.
 
 ## What it does
 
@@ -23,6 +23,15 @@ QWETHOS is one Jupyter notebook. You click **Run All**, it sets everything up, a
 5. In your tool, set the base URL to the printed `https://...trycloudflare.com/v1`, use your API key, and choose the model `qwythos-auto`.
 
 The first run takes about 30 to 45 minutes because it installs and downloads everything. Later runs with saved files are much faster.
+
+## Models
+
+| Model | Role |
+| --- | --- |
+| Qwen3.8 27B Uncensored (Q4_K_M) | Main model. About 18 GB download |
+| Qwythos 9B v2 (Q6_K) | Backup model, already tested live on Kaggle |
+
+The uncensored model is a community build and not the official one. It has fewer safety limits, so you are responsible for how you use it. Set `QW_ENABLE_27B=0` to skip the 27B download and use only the 9B.
 
 ## Files in this repo
 
@@ -55,7 +64,7 @@ Never share your API key and your tunnel link together in public.
 ## Notes
 
 - Some model files are community models. Check the licence of each model before you use it.
-- Use it only for work you are allowed to do.
+- Use it only for work you are allowed to do. Follow the law and the rules of the platform you run it on (Kaggle and Colab have their own terms).
 
 ## Author
 
